@@ -43,6 +43,7 @@ ReceiverDemo
 ├── CustomEventReceiver.java
 ├── activity_main.xml
 └── AndroidManifest.xml
+```
 
 ---
 
